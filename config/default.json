@@ -1,0 +1,14 @@
+{
+  "search": {
+    "delay": 2000,
+    "maxResults": 100,
+    "defaultCountry": "us",
+    "defaultLanguage": "en"
+  },
+  "storage": {
+    "dataDir": "./data"
+  },
+  "logging": {
+    "level": "info"
+  }
+}
